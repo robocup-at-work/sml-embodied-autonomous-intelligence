@@ -162,8 +162,23 @@ If you reference this workshop proposal in academic work, presentations, or inte
 
 ```bibtex
 @misc{EAIWS2026,
+  author       = {Masannek, Marco and Steup, Christoph and Uemura, Wataru and Viehmann, Tarik and Asad, Norouzi},
+  title        = {{Embodied Autonomous Intelligence for On-Demand Manufacturing: A RoboCup Industrial Workshop Proposal}},
+  month        = apr,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v2},
+  doi          = {10.5281/zenodo.24517732},
+  url          = {https://doi.org/10.5281/zenodo.24517732}
+}
+```
+
+Alternatively:
+
+```bibtex
+@misc{EAIWS2026,
+  author       = {Masannek, Marco and Steup, Christoph and Uemura, Wataru and Viehmann, Tarik and Asad, Norouzi},
   title        = {Embodied Autonomous Intelligence for On-Demand Manufacturing: A RoboCup Industrial Workshop Proposal},
-  author       = {Masannek, Marco and Steup, Christoph and Norouzi, Asad and Uemura, Wataru},
   year         = {2026},
   howpublished = {\url{https://github.com/robocup-at-work/sml-embodied-autonomous-intelligence}},
   note         = {EAI-Workshop proposal for the RoboCup Smart Manufacturing League (SML)}
